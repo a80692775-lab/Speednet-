@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SpeedMeter - Medidor Futurista</title>
+  <meta name="description" content="SpeedMeter — medidor de velocidad con estilo futurista y animación warp en canvas. Simulación de ping, descarga y subida.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <canvas id="warpCanvas" aria-hidden="true"></canvas>
+
+  <div class="content">
+    <header>
+      <h1>SpeedMeter</h1>
+      <p class="desc">Mide tu velocidad con estilo futurista — inspirado en el viaje a la velocidad de la luz.</p>
+    </header>
+
+    <main>
+      <div class="card" role="region" aria-labelledby="meterTitle">
+        <div class="results" aria-live="polite" aria-atomic="true">
+          <div><strong id="meterTitle">Ping:</strong> <span id="ping">--</span> ms</div>
+          <div><strong>Descarga:</strong> <span id="download">--</span> Mbps</div>
+          <div><strong>Subida:</strong> <span id="upload">--</span> Mbps</div>
+        </div>
+        <button id="startTest" aria-label="Iniciar prueba de velocidad">Iniciar prueba</button>
+      </div>
+    </main>
+
+    <p class="desc">Esto es una demo. Para integrar una prueba real, solicita la integración con un servicio de medición.</p>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
